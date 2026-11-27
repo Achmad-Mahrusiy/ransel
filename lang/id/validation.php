@@ -1,0 +1,50 @@
+<?php
+
+return [
+    'after_or_equal' => ':Attribute harus sama dengan atau setelah :date.',
+    'confirmed' => 'Konfirmasi :attribute tidak cocok.',
+    'date' => ':Attribute bukan tanggal yang valid.',
+    'email' => ':Attribute harus berupa alamat email yang valid.',
+    'exists' => ':Attribute yang dipilih tidak ditemukan.',
+    'image' => ':Attribute harus berupa gambar.',
+    'in' => ':Attribute yang dipilih tidak valid.',
+    'integer' => ':Attribute harus berupa angka bulat.',
+    'max' => [
+        'file' => ':Attribute maksimal :max kilobita.',
+        'numeric' => ':Attribute maksimal :max.',
+        'string' => ':Attribute maksimal :max karakter.',
+    ],
+    'mimes' => ':Attribute harus berformat :values.',
+    'min' => [
+        'numeric' => ':Attribute minimal :min.',
+        'string' => ':Attribute minimal :min karakter.',
+    ],
+    'password' => [
+        'min' => ':Attribute minimal :min karakter.',
+    ],
+    'regex' => 'Format :attribute tidak valid.',
+    'required' => ':Attribute wajib diisi.',
+    'string' => ':Attribute harus berupa teks.',
+    'unique' => ':Attribute ini sudah dipakai.',
+    'uploaded' => ':Attribute gagal diunggah.',
+
+    'attributes' => [
+        'name' => 'nama',
+        'email' => 'email',
+        'password' => 'kata sandi',
+        'jumlah' => 'jumlah',
+        'tanggal_pinjam' => 'tanggal berangkat',
+        'tanggal_kembali' => 'tanggal kembali',
+        'keperluan' => 'keperluan',
+        'alat_id' => 'alat',
+        'nama' => 'nama',
+        'kode' => 'kode alat',
+        'kategori_id' => 'kategori',
+        'stok' => 'stok',
+        'kondisi' => 'kondisi',
+        'deskripsi' => 'deskripsi',
+        'foto' => 'foto',
+        'keterangan' => 'keterangan',
+        'catatan_admin' => 'catatan',
+    ],
+];
